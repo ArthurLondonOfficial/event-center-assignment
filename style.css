@@ -1,0 +1,147 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+
+body {
+  min-height: 100vh;
+  color: #e17329;
+}
+
+body {
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  display: flex;
+  flex-direction: column;
+  line-height: 1.6;
+}
+
+.main-container {
+  flex: 1;
+}
+
+.navbar {
+  background-color: #a5e1b5;
+  color: rgb(255, 228, 228);
+  padding: 20px 30px;
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  justify-content: flex-start;
+  gap: 15px;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: rgb(217, 136, 14);
+  font-weight: bold;
+}
+
+.hero h1 {
+  margin-bottom: 20px;
+  font-size: 2.5em;
+}
+
+.hero p {
+  margin-bottom: 30px;
+  font-size: 1.2em;
+}
+
+.hero-image {
+  border-radius: 10px;
+}
+
+.portfolio {
+  text-align: center;
+  padding: 40px;
+}
+
+.card-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 40px;
+  background-color: #ffffffa1;
+}
+
+
+.portfolio h2 {
+  font-size: 2em;
+  margin-bottom: 20px;
+}
+.portfolio h3 {
+  font-size: 1.5em;
+  margin-bottom: 20px;
+}
+
+.card {
+  border: 1px solid #acf5b0;
+  width: 300px;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.card-content {
+  padding: 20px;
+}
+
+.card-content h3 {
+  margin-bottom: 10px;
+}
+
+.footer {
+  background-color: #333;
+  color: white;
+  padding: 20px;
+  text-align: center;
+  width: 100%;
+}
+
+.footer ul {
+  list-style: none;
+  padding-bottom: 10px;
+}
+
+.footer ul li {
+  display: inline;
+  margin-right: 15px;
+}
+
+.footer a {
+  text-decoration: none;
+  color: rgb(170, 89, 8);
+}
+
+/* Rounded button style */
+.rounded-button {
+  background-color: #04AA6D; /* A green background */
+  border: none;              /* Remove default border */
+  color: #ffffff;            /* White text */
+  padding: 15px 32px;        /* Some padding */
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  margin: 4px 2px;
+  cursor: pointer;           /* Hand cursor on hover */
+  border-radius: 12px;       /* Rounded corners (adjust value as needed) */
+  transition: background-color 0.3s, transform 0.3s;
+}
+
+.rounded-button:hover {
+  background-color: #ff4a9e;
+  transform: scale(1.05);
+}
+
+.table-container {
+  overflow-x: auto;
+  margin-top: 20px;
+  border: 0;
+  background: #55e3b6;
+}
+  
